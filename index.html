@@ -1,0 +1,265 @@
+<!DOCTYPE html>
+<html lang="tr">
+
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description"
+    content="Yemek Sitesi, html ve css kullanarak geliştirdiğim yemek sitesi içerisinde anasayfa , menüler ,hakkımızda ,iletişim bölümleri ve indirimli yemekler , popüler yemekler bulunmaktadır. Aradığınız yemekleri web sayfamdan kolayca aratıp siparişini verebilirisiniz.">
+  <meta name="keywords" content="Yemek sitesi, sıcak yemek, popüler yemekler, indirimli yemekler
+  tüm yemekler, html, css">
+  <title>Yemek Sitesi</title>
+  <link rel="shortcut icon" href="img/favicon.png" type="image/x-icon">
+  <link rel="stylesheet" href="style.css">
+</head>
+
+<body id="top">
+  <!-- header start -->
+  <header>
+    <h1>Lezzetli Yemekler</h1>
+    <nav>
+      <ul>
+        <li><a href="index.html">Anasayfa</a></li>
+        <li><a href="menuler.html">Menüler</a></li>
+        <li><a href="hakkimizda.html">Hakkımızda</a></li>
+        <li><a href="#iletisim">İletişim</a></li>
+      </ul>
+    </nav>
+  </header>
+  <!-- header end -->
+  <!-- search start -->
+  <section class="search">
+    <input type="text" placeholder="Yemek Ara...">
+    <button class="call" type="button">Ara</button>
+  </section>
+  <!-- search end -->
+  <!-- hero start -->
+  <section class="hero">
+    <h2>Lezzetli Yemeklerin Tek Adresi</h2>
+    <p>Lezzetli yemekler size bir tık uzakta...</p>
+    <a href="menuler.html" class="btn">Yemekleri Keşfet</a>
+  </section>
+  <!-- hero end -->
+  <!-- main start -->
+  <main>
+    <!-- discounted-meals start -->
+    <section class="discounted-meals">
+      <h3>İndirimli Yemekler</h3>
+      <div class="container">
+        <div class="meal">
+          <img src="img/iskender.JPG" alt="İskender yemeği">
+          <h4>İskender</h4>
+          <p>Yoğurt ve tereyağı ile soslanmış döner üzerine yapılan lezzetli bir yemek.</p>
+          <span class="price"><strong>Fiyat: </strong><del>500 TL</del> 450 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/adana-kebap.jpg" alt="Adana kebabı">
+          <h4>Adana Kebap</h4>
+          <p>İnce kıyılmış dana etiyle yapılan, közlenmiş sebzelerle servis edilen nefis bir kebap çeşidi.</p>
+          <span class="price"><strong>Fiyat: </strong><del>350 TL</del> 300 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/lahmacun.jpg" alt="Lahmacun">
+          <h4>Lahmacun</h4>
+          <p>İnce hamur üstüne dana kıyması, soğan ve baharatlarla yapılan yemek çeşidi.</p>
+          <span class="price"><strong>Fiyat: </strong><del>200 TL</del> 150 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+      </div>
+    </section>
+    <!-- discounted-meals end -->
+    <!-- popular meals start -->
+    <section class="popular-meals">
+      <h3>Popüler Yemekler</h3>
+      <div class="container">
+        <div class="meal">
+          <img src="img/icli-kofte.jpg" alt="İçli köfte">
+          <h4>İçli Köfte</h4>
+          <p>Bulgurun içine kıyma konularak hazırlanan, kızartılarak servis edilen bir lezzet.</p>
+          <span class="pop">Popüler</span>
+          <span class="price"><strong>Fiyat: </strong>100 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/imam-bayildi.jpg" alt="İmam bayıldı">
+          <h4>İmam Bayıldı</h4>
+          <p>Biber ve domatesle doldurulmuş, zeytinyağla pişirilen bir sebze yemeği.</p>
+          <span class="pop">Popüler</span>
+          <span class="price"><strong>Fiyat: </strong>130 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/karniyarik.jpg" alt="Karnıyarık">
+          <h4>Karnıyarık</h4>
+          <p>Patlıcanın ortadan ikiye ayrılıp içine kıyma harcı doldurulmasıyla yapılan bir yemek.</p>
+          <span class="pop">Popüler</span>
+          <span class="price"><strong>Fiyat: </strong>120 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/beyran-corbasi.jpg" alt="Beyran çorbası">
+          <h4>Beyran Çorbası</h4>
+          <p>Bulgur, et ve baharatlarla hazırlanan, genellikle kahvaltılarda tercih edilen bir Türk çorbasıdır.</p>
+          <span class="pop">Popüler</span>
+          <span class="price"><strong>Fiyat: </strong>150 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/firinda-patates.jpg" alt="Fırında patates">
+          <h4>Fırında Patates</h4>
+          <p>Dilim patatesler fırın içerisinde 180 derecede yaklaşık 25 dakika kızartılır.</p>
+          <span class="pop">Popüler</span>
+          <span class="price"><strong>Fiyat: </strong>80 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/mevsim-salata.jpg" alt="Mevsim salatası">
+          <h4>Mevsim Salatası</h4>
+          <p>Taze yeşillikler, dengeleyici besinler ile sofraların olmazsa olmazlarındandır.</p>
+          <span class="pop">Popüler</span>
+          <span class="price"><strong>Fiyat: </strong>80 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+      </div>
+    </section>
+    <!-- popular meals end -->
+    <!-- all meals start -->
+    <section class="all-meals">
+      <h3>Tüm Yemekler</h3>
+      <div class="container">
+        <div class="meal">
+          <img src="img/kuru-fasulye.jpg" alt="Kuru fasulye">
+          <h4>Kuru Fasulye</h4>
+          <p>Kuru fasulyenin haşlanarak pişirilmesiyle oluşturulan bir yemek.</p>
+          <span class="price"><strong>Fiyat: </strong>120 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/pide.jpg" alt="Pide">
+          <h4>Pide</h4>
+          <p>Üzerine kıyma, kuşbaşı et, sucuk veya peynir konulan, açık/kapalı hamurlu bir yemek.</p>
+          <span class="price"><strong>Fiyat: </strong>180 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/baklava.jpg" alt="Baklava">
+          <h4>Baklava</h4>
+          <p>Fıstık, şekerle ve ince yufkayla hazırlanan bir tatlı çeşidi.</p>
+          <span class="price"><strong>Fiyat: </strong>800 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/manti.jpg" alt="Mantı">
+          <h4>Mantı</h4>
+          <p>İçine kıyma konulmuş hamur parçalarının kaynar suda pişirilmesiyle hazırlanan bir yemek.</p>
+          <span class="price"><strong>Fiyat: </strong>150 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/yaprak-sarma.jpg" alt="Yaprak sarma">
+          <h4>Yaprak Sarma</h4>
+          <p>İç harcının yapraklara sarılmasıyla hazırlanan bir meze veya ana yemek.</p>
+          <span class="price"><strong>Fiyat: </strong>100 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/izmir-kofte.jpg" alt="İzmir köfte">
+          <h4>İzmir Köfte</h4>
+          <p>İçine kıyma, soğan, maydanoz, baharat konularak kızartılarak hazırlanan bir yemek.</p>
+          <span class="price"><strong>Fiyat: </strong>130 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/etli-yaprak-sarma.jpg" alt="Etli yaprak sarma">
+          <h4>Etli Yaprak Sarma</h4>
+          <p>İç harç olarak kıyma ve pirinç konulan yapraklar ile hazırlanan bir yemek.</p>
+          <span class="price"><strong>Fiyat: </strong>120 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/hamsili-pilav.jpg" alt="Hamsili pilav">
+          <h4>Hamsili Pilav</h4>
+          <p>Pirincin üstüne dizilmiş hamsi filetoları ile yapılan, lezzetli bir pilav türü.</p>
+          <span class="price"><strong>Fiyat: </strong>220 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/kuru-kofte.jpg" alt="Kuru köfte">
+          <h4>Kuru Köfte</h4>
+          <p>Kıyma, soğan, ekmek içi ve baharatlarla yoğrulup kızartılan bir köfte türü.</p>
+          <span class="price"><strong>Fiyat: </strong>100 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/etli-karnabahar.jpg" alt="Etli karnabahar">
+          <h4>Etli Karnabahar</h4>
+          <p>Karnabaharın haşlanarak, içine kıyma eklenip pişirilmesiyle hazırlanan bir sebze yemeği.</p>
+          <span class="price"><strong>Fiyat: </strong>150 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/tavuklu-pilav.jpg" alt="Tavuklu pilav">
+          <h4>Tavuklu Pilav</h4>
+          <p>Tavuk eti ve pirincin birlikte pişirilmesiyle hazırlanan bir pilav türü.</p>
+          <span class="price"><strong>Fiyat: </strong>120 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/etli-nohut.jpg" alt="Etli nohut">
+          <h4>Etli Nohut</h4>
+          <p>Nohutun kuşbaşı eti ile birlikte pişirilmesiyle hazırlanan bir yemek.</p>
+          <span class="price"><strong>Fiyat: </strong>170 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/patlican-kebabi.jpg" alt="Patlıcan kebabı">
+          <h4>Patlıcan Kebabı</h4>
+          <p>Patlıcanların közlenip üzerine et konulmasıyla yapılan bir kebap çeşidi.</p>
+          <span class="price"><strong>Fiyat: </strong>180 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/yogurtlu-kabak.jpg" alt="Yoğurtlu kabak">
+          <h4>Yoğurtlu Kabak</h4>
+          <p>Kabakların rendelenip, yoğurtla servis edilmesiyle yapılan bir meze türü.</p>
+          <span class="price"><strong>Fiyat: </strong>150 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+        <div class="meal">
+          <img src="img/bulgur-pilavi.jpg" alt="Bulgur pilavı">
+          <h4>Bulgur Pilavı</h4>
+          <p>Bulgur pilavı, ince kırılmış bulguru pişirerek elde edilen bir pilav çeşididir.</p>
+          <span class="price"><strong>Fiyat: </strong>100 TL</span>
+          <button class="order" type="button">Sipariş Ver</button>
+        </div>
+      </div>
+    </section>
+    <!-- all meals end -->
+  </main>
+  <!-- main end -->
+  <!-- footer start -->
+  <footer>
+    <h2 id="iletisim">İletişim</h2>
+    <div class="contact">
+      <a href="https://www.linkedin.com/in/omer-kurnaz-/" target="_blank"><img src="img/linkedin.png"
+          alt="Linkedin Görseli"></a>
+      <a href="https://x.com/MER1047354" target="_blank"><img src="img/twitter.png" alt="X Görseli"></a>
+      <a href="https://github.com/Omer1640" target="_blank"><img src="img/github-logo.png" alt="Github Görseli"></a>
+    </div>
+    <p>&copy; 2026 Lezzetli Yemekler Web Sitesi Tüm Hakları Saklıdır.</p>
+    <div class="scrol">
+      <a href="#top">
+        <svg xmlns="http://www.w3.org/2000/svg" width="16" height="16" fill="currentColor" class="bi bi-arrow-up"
+          viewBox="0 0 16 16">
+          <path fill-rule="evenodd"
+            d="M8 15a.5.5 0 0 0 .5-.5V2.707l3.146 3.147a.5.5 0 0 0 .708-.708l-4-4a.5.5 0 0 0-.708 0l-4 4a.5.5 0 1 0 .708.708L7.5 2.707V14.5a.5.5 0 0 0 .5.5" />
+        </svg>
+      </a>
+    </div>
+  </footer>
+  <!-- footer end -->
+</body>
+
+</html>
