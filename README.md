@@ -4,9 +4,7 @@ Bu proje, HTML ve CSS kullanarak geliştirdiğim basit bir yemek sitesi arayüz�
 
 ## Canlı Demo
 
-Projeyi Vercel üzerinden yayınladıktan sonra canlı demo linkini buraya ekleyeceğim:
-
-[Canlı Demoyu Görüntüle](BURAYA_VERCEL_LINKINI_EKLE)
+[Canlı Demoyu Görüntüle](https://lezzetli-yemekler.vercel.app/)
 
 ## Ekran Görüntüsü
 
